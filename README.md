@@ -47,4 +47,18 @@ http://localhost:5173
 ```
 
 You can now test the application!
-- **Tip**: Open `http://localhost:5173/menu` (Customer) in one tab and `http://localhost:5173/admin` (Admin) in another tab side-by-side. Place an order on the customer side and watch it appear instantly on the admin side!
+
+---
+
+### 💡 Pro-Tip for Demoing
+
+To properly demonstrate the live syncing capabilities without a backend, open two separate browser windows side-by-side:
+
+- **Window 1 (Customer Menu):** Navigate to [http://localhost:5173/menu](http://localhost:5173/menu)
+- **Window 2 (Admin POS):** Navigate to [http://localhost:5173/admin](http://localhost:5173/admin)
+
+**How to demo:**
+1. Keep the Admin window open on the right side of your screen.
+2. Using the Customer window on the left, browse the menu, add items to your cart, and proceed to checkout.
+3. Complete the mock UPI payment.
+4. **Watch the magic:** As soon as the "Order Placed" success screen appears, glance over at the Admin window—your new order will instantly pop up on the dashboard and in the Orders list!
